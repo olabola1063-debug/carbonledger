@@ -16,6 +16,8 @@ from stellar_sdk.soroban_rpc import SendTransactionStatus
 
 load_dotenv()
 from log import get_logger  # noqa: E402 — must come after load_dotenv
+import utils.transport
+import utils.session
 log = get_logger("price_oracle")
 
 # ── Config ────────────────────────────────────────────────────────────────────
