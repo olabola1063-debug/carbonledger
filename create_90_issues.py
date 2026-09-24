@@ -3,6 +3,8 @@
 import subprocess
 import time
 
+import utils.transport
+import utils.session
 REPO = "Carbon-Ledger-stellar/carbonledger"
 
 ISSUES = [
