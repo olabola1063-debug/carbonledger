@@ -37,6 +37,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from retry_submitter import DeadLetterStore  # noqa: E402
 
+import utils.transport
+import utils.session
 EXIT_OK = 0
 EXIT_OVER_THRESHOLD = 1
 EXIT_ERROR = 2
